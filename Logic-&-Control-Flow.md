@@ -8,6 +8,8 @@ Rennos reads your **IDE top-down**. However, certain lines can be **skipped or t
 The `Rn.if` function is the **most powerful** tool in the Rennos language, it evaluates a comparison of a **Variable/Array** and, if **true** calls a **target line**.
 
 **Basic Syntax:** `Rn.if(value1,operator,value2,target_line)`
+> **NOTICE:** You can compare between an **Array-to-Literal, an Array-to-Variable, an Array-to-Array**, and vice-versa!
+
 ### Chaining Logic
 Rennos supports **multi-stage decision making** in a single line, using `&else` and `elseif` in the end of an `Rn.if` condition, this supports **multiple** `$elseif` conditions for **complex decision making!**
 
