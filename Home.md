@@ -1,2 +1,2 @@
 # Home
-**Rennos** is a lightweight programming language made completely in Google Sheets with the using formulas only, offering data storage, conditional branching, text concatenation, and simple arithmetic. It is a Near-Turing Complete language, meaning you can make **almost** anything with it.
+**Rennos** is a lightweight programming language made completely in Google Sheets with the using formulas only, offering **data storage, conditional branching, text concatenation, and simple arithmetic.** It is a Near-Turing Complete language, meaning you can make **almost** anything with it.
