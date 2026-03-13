@@ -1,5 +1,5 @@
 ## Introduction to Control Flow
-Rennos is **sequential and imperative** language, it executes code from **line 1** to **line 256**. Control Flow commands allow you to manipulate this path to create branches, and complex conditional logic.
+Rennos is a **sequential and imperative** language, it executes code from **line 1** to **line 256**. Control Flow commands allow you to manipulate this path to create branches, and complex conditional logic.
 ## Instruction Pointer
 Rennos reads your **IDE top-down**. However, certain lines can be **skipped or targeted**:
 * **Active Lines**: Standard functions execute immediately.
