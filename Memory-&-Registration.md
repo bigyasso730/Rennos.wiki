@@ -18,11 +18,8 @@ Rennos provides a function for listing types of **Variables/Arrays**, with the `
 > A provided mapping for `Rn.type`
 
 > Text: **STRING**
-
 > Integer: **INT**
-
 > Float: **FLOAT**
-
 > Boolean(TRUE/FALSE): **BOOL**
 
 ## Data Troubleshooting:
