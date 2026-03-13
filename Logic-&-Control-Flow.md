@@ -8,7 +8,7 @@ Rennos reads your **IDE top-down**. However, certain lines can be **skipped or t
 The `Rn.if` function is the **most powerful** tool in the Rennos language, it evaluates a comparison of a **Variable/Array** and, if **true** calls a **target line**.
 
 **Basic Syntax:** `Rn.if(value1,operator,value2,target_line)`
-> **NOTICE:** You can compare between an **Array-to-Literal, an Array-to-Variable, an Array-to-Array**, and vice-versa!
+> **NOTICE:** You can compare between an **Array-to-Literal, an Array-to-Variable, an Array-to-Array**, and vice-versa! Ensure that you use `{my_variable}` for **Variables** and `[my_array,index]` for **Arrays**.
 
 ### Chaining Logic
 Rennos supports **multi-stage decision making** in a single line, using `&else` and `elseif` in the end of an `Rn.if` condition, this supports **multiple** `$elseif` conditions for **complex decision making!**
@@ -35,6 +35,7 @@ Rennos supports **multi-stage decision making** in a single line, using `&else` 
 Rennos provides a way to **directly call** a specific line regardless of conditions by using `Rn.call`. This is primarily used to **repeat** a line or activate **Deferred Functions**.
 
 **Syntax:** `Rn.call(target_line_number)`
+> **NOTICE:** You cannot call other lines containing `Rn.call` functions, even its own line!
 ## Deferred Functions
 Deferred functions act as **bookmarks** in the Rennos language, they don't execute unless called by a direct `Rn.call()` or a conditional `Rn.if`. They consist of a prefixed `::` and a regular command.
 > **NOTICE:** Writing a **Deferred Function** will display as `DeferredExec: Awaiting call`.
