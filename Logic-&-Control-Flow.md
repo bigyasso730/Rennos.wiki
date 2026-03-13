@@ -9,7 +9,7 @@ The `Rn.if` function is the **most powerful** tool in the Rennos language, it ev
 
 **Basic Syntax:** `Rn.if(value1,operator,value2,target_line)`
 ### Chaining Logic
-Rennos supports **multi-stage decision making** in a single line, using `&else` and `elseif` in the end of an `Rn.if` condition, this supports **multiple** `elseif` conditions for **complex decision making!**
+Rennos supports **multi-stage decision making** in a single line, using `&else` and `elseif` in the end of an `Rn.if` condition, this supports **multiple** `$elseif` conditions for **complex decision making!**
 
 **Else/ElseIf Syntax**
 `Rn.if(value1,operator,value2,target_line&else/elseif,value3,operator,value4,alternate_target_line...)`
@@ -33,3 +33,6 @@ Rennos supports **multi-stage decision making** in a single line, using `&else` 
 Rennos provides a way to **directly call** a specific line regardless of conditions by using `Rn.call`. This is primarily used to **repeat** a line or activate **Deferred Functions**.
 
 **Syntax:** `Rn.call(target_line_number)`
+## Deferred Functions
+Deferred functions act as **bookmarks** in the Rennos language, they don't execute unless called by a direct `Rn.call()` or a conditional `Rn.if`. They consist of a prefixed `::` and a regular command.
+> **NOTICE:** Writing a **Deferred Function** will display as `DeferredExec: Awaiting call`.
