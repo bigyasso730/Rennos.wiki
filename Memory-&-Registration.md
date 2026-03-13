@@ -16,7 +16,6 @@ Writing to data uses the normal **Rennos IDE**.
 ## Inspecting Written Data
 Rennos provides a function for listing types of **Variables/Arrays**, with the `Rn.type(input1&input2&input3)` function, you can list **Literals, Variables, Array Indexes** in the function and get their types, It supports any amount of inputs and lists them in the order you put them in.
 > A provided mapping for `Rn.type`
-
 > Text: **STRING**
 > Integer: **INT**
 > Float: **FLOAT**
