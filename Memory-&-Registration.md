@@ -7,7 +7,7 @@ Rennos currently has two data types, those being **Variables** and **Arrays**
 Registering data does not use the normal **Rennos IDE**.
 * For registering **Variables**, go to the `RENNOS VARIABLE REGISTRY` section in your IDE sheet, and write `Rn.reg{(my_variable)}`
 * For registering **Arrays**, go to the `RENNOS ARRAY REGISTRY` section in your IDE sheet, and write `Rn.reg[(my_array)]`
-> **NOTICE:** Each data type has **64 slots** for registering a new **Variable/Array**, for example, writing `Rn.reg[(FishTypes)]` in **line 5** of the `RENNOS ARRAY REGISTER` will register that array to **slot 5** of the **Array Memory**.
+> **NOTICE:** Each data type has **64 slots** for registering a new **Variable/Array**, for example, writing `Rn.reg[(FishTypes)]` in **line 5** of the `RENNOS ARRAY REGISTER` will register that array to **slot 5** of the **Array Memory**. Also note that **Array slots** begin with **1**, not **0**
 ## Writing to Data
 Writing to data uses the normal **Rennos IDE**.
 * For writing to a **Variable**, write `Rn.write{(my_variable),value}`
