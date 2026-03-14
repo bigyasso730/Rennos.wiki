@@ -11,6 +11,6 @@ You can join multiple pieces of data together using the `&` symbol. This allows 
 ## Printing Dynamic Data
 `Rn.print` supports three types of data injection:
 * **Variables:** Use `{my_variable}` to print a **stored value**.
-* **Arrays:** Use `{my_array,index}` to print a **specfic array index**.
-* **Whole Arrays:** Use `{my_array}` to print the **entire array**.
-> **NOTICE:** You can also print **Array ranges** using `{my_array,min-max}` or list specific array indexes using `{my_array,num1,num2,num3...}`
+* **Arrays:** Use `[my_array,index]` to print a **specfic array index**.
+* **Whole Arrays:** Use `[my_array]` to print the **entire array**.
+> **NOTICE:** You can also print **Array ranges** using `[my_array,min-max]` or list specific array indexes using `[my_array,num1,num2,num3...]`
