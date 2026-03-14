@@ -4,9 +4,13 @@ Mathematical operations in Rennos are **standalone instructions**. They calculat
 > Rennos provides **mappings** for all mathematical commands:
 
 > `Rn.add(value1,value2)`: calculates **addition** between two values
+
 > `Rn.sub(value1,value2)`: calculates **subtraction** between two values
+
 > `Rn.mul(value1,value2)`: calculates **multiplication** between two values
+
 > `Rn.div(value1,value2)`: calculates **division** between two values
+
 ## Randomization
 Rennos provides a function for generating a **random value** between two values.
 
