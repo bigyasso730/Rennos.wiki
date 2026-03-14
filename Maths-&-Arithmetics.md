@@ -18,9 +18,9 @@ Rennos provides a function for generating a **random value** between two values.
 > **NOTICE:** Using a `Rn.rand` command always updates with a new result when the sheet is **recalculated** by adding new code, which is a **limitation** with how **Google Sheets** works.
 ## Data Compatibility
 Rennos is **flexible** with how you provide **numbers to math** commands. You can mix and match three different sources:
-* **Literals:** Raw numbers like 5 or 3.14.
+* **Literals:** Raw numbers like 5 or 3.14. `{my_variable}`
 * **Variables:** Registered **Variables** containing numbers.
-* **Arrays:** **Array indexes** containing numbers.
+* **Arrays:** **Array indexes** containing numbers. `[my_array,index]`
 ## Math Troubleshooting
 **Calculations** are protected by **several safety checks** to prevent the **IDE** from crashing.
 1. **MathDivZeroError:** Triggered if you attempt to divide a number by zero.
