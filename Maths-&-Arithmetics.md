@@ -21,7 +21,7 @@ Rennos is **flexible** with how you provide **numbers to math** commands. You ca
 * **Literals:** Raw numbers like 5 or 3.14.
 * **Variables:** Registered **Variables** containing numbers. `{my_variable}`
 * **Arrays:** **Array indexes** containing numbers. `[my_array,index]`
-> **NOTICE:** Math outputs are currently **display only**, they do not change the **data** mentioned in its function.
+> **NOTICE:** as of **Rennos Alpha 1.1**, math outputs now affect the data mentioned. **For example**, `Rn.add({x},1)` where `x=5` will now change to `x=6`.
 ## Math Troubleshooting
 **Calculations** are protected by **several safety checks** to prevent the **IDE** from crashing.
 1. **MathDivZeroError:** Triggered if you attempt to divide a number by zero.
